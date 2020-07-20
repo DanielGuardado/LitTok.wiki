@@ -3,7 +3,7 @@
 ***
 
 * [MVP List](https://github.com/DanielGuardado/TikTak/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/DanielGuardado/TikTak/wiki/Schema)
 * Sample State
 * Frontend Routes and Components
 * Backend Routes
