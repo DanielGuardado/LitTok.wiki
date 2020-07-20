@@ -1,4 +1,7 @@
-### TikTak Design Documentation
+# TikTak Design Documentation
+
+***
+
 * MVP List
 * Schema
 * Sample State
