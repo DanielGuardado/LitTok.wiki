@@ -32,14 +32,16 @@
         description: "Here's a cool video of my cat",
         uploader_id: 3,
         comments: [10, 12, 13, 15],
-        viewCount: 35,      
+        viewCount: 35,
+        attachment: "coolTikTak.mp4",      
       },
       56: {
         id: 56,
         description: "Here's a cool video of my dog",
         uploader_id: 2,
         comments: [15, 19, 20, 25],
-        viewCount: 100,      
+        viewCount: 100,
+        attachment: "coolerTikTak.mp4"      
       },
     },
     comments: {
