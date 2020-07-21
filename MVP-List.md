@@ -8,8 +8,8 @@
 ***
 
 ## 2. Account creation, login/logout and demo login
-* Users have the ability to login, logout and sign up
-* Users are not required to login in order to use the application but will have a demo login to try out some of the logged in features
+* Users have the ability to login, logout and sign up.
+* Users are not required to login in order to use the application but will have a demo login to try out some of the logged in features.
 * Users who aren’t logged in will be able to view content on the app but will not be able to comment, like or upload any videos.
 
 ***
