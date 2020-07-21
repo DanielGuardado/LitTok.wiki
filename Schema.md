@@ -14,9 +14,9 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime      |   not null |
 
-* Index on username, unique: true
-* Index on email, unique: true
-* Index on sesion_token unique: true
+* Index on `username`, unique: true
+* Index on `email`, unique: true
+* Index on `sesion_token` unique: true
 
 ***
 
@@ -32,8 +32,8 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime      |   not null |
 
-* uploader_id references users
-* Index on uploader_id
+* `uploader_id` references users
+* Index on `uploader_id`
 
 ***
 
@@ -48,9 +48,9 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime      |   not null |
 
-* author_id references users
-* video_id references videos
-* Indexed on [:author_id, :video_id], unique: true
+* `author_id` references users
+* `video_id` references videos
+* Indexed on [`:author_id`, `:video_id`], unique: true
 
 ***
 
@@ -65,8 +65,8 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime      |   not null |
 
-* user_id references users
-* Index on [:likeable_id, :likeable_type]
+* `user_id` references users
+* Index on [`:likeable_id`, `:likeable_type`]
 
 ## Followers
 
@@ -78,6 +78,6 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime      |   not null |
 
-* follower_id references users
-* followee_id references users
-* Index on [:follower_id, :followee_id]
+* `follower_id` references users
+* `followee_id` references users
+* Index on [`:follower_id`, `:followee_id`]
