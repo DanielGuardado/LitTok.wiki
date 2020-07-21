@@ -29,7 +29,6 @@
     videos: {
       50: {
         id: 50,
-        video_url: "https://www.youtube.com/watch?v=yQb1KFTN5EM",
         description: "Here's a cool video of my cat",
         uploader_id: 3,
         comments: [10, 12, 13, 15],
@@ -37,7 +36,6 @@
       },
       56: {
         id: 56,
-        video_url: "https://www.youtube.com/watch?v=yQb1KFTN5Qe",
         description: "Here's a cool video of my dog",
         uploader_id: 2,
         comments: [15, 19, 20, 25],
