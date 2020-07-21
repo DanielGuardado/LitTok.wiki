@@ -6,4 +6,4 @@
 * [Schema](https://github.com/DanielGuardado/TikTak/wiki/Schema)
 * [Sample State](https://github.com/DanielGuardado/TikTak/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/DanielGuardado/TikTak/wiki/Frontend-Routes-and-Components)
-* Backend Routes
+* [Backend Routes](https://github.com/DanielGuardado/TikTak/wiki/Backend-Routes)
