@@ -25,7 +25,6 @@
 | Column Name   | Data Type     | Details|
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
-| video_url      | string      |   not null |
 | description | string      |  optional   |
 | counter      | integer | not null |
 | uploader_id      | integer      |   not null, indexed, foreign key |
