@@ -1,7 +1,7 @@
 # TikTak Design Documentation
-
+TikTak wiki!
 ***
-
+[TikTak Live]()
 * [MVP List](https://github.com/DanielGuardado/TikTak/wiki/MVP-List)
 * [Schema](https://github.com/DanielGuardado/TikTak/wiki/Schema)
 * [Sample State](https://github.com/DanielGuardado/TikTak/wiki/Sample-State)
