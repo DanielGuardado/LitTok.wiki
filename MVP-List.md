@@ -40,6 +40,7 @@
 ## 6. Following (8/3/20-8/4/20, 2 Days)
 * Logged in users will have the ability to follow other users.
 * Logged out users will be prompted to login before following a user.
+* Users will be able to unfollow users they follow
 
 ***
 
