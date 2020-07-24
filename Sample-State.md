@@ -60,9 +60,9 @@
       28: {
         id: 28,
         body: "Yeah super cool!",
-        author_id: 4
-        video_id: 20
-        parent_comment_id: 25
+        author_id: 4,
+        video_id: 20,
+        parent_comment_id: 25,
     },
   },
   ui: {
