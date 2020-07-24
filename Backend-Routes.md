@@ -15,6 +15,7 @@
 - GET /api/videos/ - Return all videos
 - GET /api/videos/:video_id - Return a specific video
 - POST /api/videos/ - Creates a new video
+- POST /api/videos/:video_id/view - add view to video
 - PATCH /api/videos/:video_id - Edit a video description
 - DELETE /api/videos/:video_id - Delete's a video
 ## Likes
