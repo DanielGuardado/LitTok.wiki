@@ -4,7 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: "TikTakLover",
+        username: "LitTokLover",
         uploadedVideos: [94, 234],
         likedVideos: [20,42],
         likedComments: [39, 67],
@@ -33,7 +33,7 @@
         uploader_id: 3,
         comments: [10, 12, 13, 15],
         viewCount: 35,
-        attachment: "coolTikTak.mp4",      
+        attachment: "coolLitTok.mp4",      
       },
       56: {
         id: 56,
@@ -41,7 +41,7 @@
         uploader_id: 2,
         comments: [15, 19, 20, 25],
         viewCount: 100,
-        attachment: "coolerTikTak.mp4"      
+        attachment: "coolerLitTok.mp4"      
       },
     },
     comments: {
@@ -70,7 +70,7 @@
   },
   errors: {
     login: ["Incorrect account or password"],
-    loggedOut: ["Log in to TikTak"]
+    loggedOut: ["Log in to LitTok"]
   },
   session: { currentUserId: 13 }
 }
