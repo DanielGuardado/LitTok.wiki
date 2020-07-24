@@ -24,6 +24,7 @@
 ## Comments
 - POST /api/videos/:video_id/comments - Add a comment to a video
 - DELETE /api/comments/:comment_id - Remove a comment
+- POST /api/comments/:parent_comment_id/comment - Add a reply to a comment
 ## Follow
 - POST /api/users/:user_id/follow - Start following a user
 - DELETE /api/users/:user_id/follow - Stop following a user
