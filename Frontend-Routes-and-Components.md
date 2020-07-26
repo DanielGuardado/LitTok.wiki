@@ -14,9 +14,11 @@ These routes will be rendered in the Main Content.
   - Splash(if not logged in)
 - /foryou
   - VideoIndex
+- /following
+  - FollowedVideoIndex
 - /login
   - SessionForm
-- /logout
+- /signup
   - SessionForm
 - /upload
   - VideoUploadForm
