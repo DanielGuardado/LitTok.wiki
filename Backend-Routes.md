@@ -7,7 +7,7 @@
 
 ## Users
 - POST /api/users - Sign up a user
-- GET /api/users/:user_id - Return the specific users videos
+- GET /api/users/:user_id - Return all the users information
 ## Session
 - POST /api/session - Log in user
 - DELETE /api/session - Logout user
@@ -15,7 +15,7 @@
 - GET /api/videos/ - Return all videos
 - GET /api/videos/:video_id - Return a specific video
 - POST /api/videos/ - Creates a new video
-- POST /api/videos/:video_id/view - add view to video
+- POST /api/videos/:video_id/views - add view to video
 - PATCH /api/videos/:video_id - Edit a video description
 - DELETE /api/videos/:video_id - Delete's a video
 ## Likes
@@ -26,5 +26,5 @@
 - DELETE /api/comments/:comment_id - Remove a comment
 - POST /api/comments/:parent_comment_id/reply - Add a reply to a comment
 ## Follow
-- POST /api/users/:user_id/follow - Start following a user
-- DELETE /api/users/:user_id/follow - Stop following a user
+- POST /api/users/:user_id/follows - Start following a user
+- DELETE /api/users/:user_id/follows - Stop following a user
