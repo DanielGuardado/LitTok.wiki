@@ -19,13 +19,11 @@
 * Logged in users will have the ability to upload video clips(up to 1 minute in length) and add a description to the video.
 * All users will have the ability to view videos and share videos.
 * Users will have the ability to delete any videos that they created or edit any of the descriptions of videos they have uploaded.
-* Videos will display how many users have viewed the video.
 
 ***
 
 ## 4. Comments (8/1/20)
 * Logged in users will have the ability to comment on videos
-* Logged in users will have the ability to reply to comments on videos
 * Logged out users will be prompted to login before being able to comment on a video
 
 ***
@@ -43,15 +41,14 @@
 * Users will be able to unfollow users they follow
 
 ***
-
-## 7. Video Feed (8/5/20-8/6/20, 2 Days)
-* Logged in users will have the ability to filter videos on the homepage and switch from 'For You' to 'Following' in order to only show videos of users they are following.
+## 7. Profiles (8/5/20-8/6/20, 2 Days)
+* Each user will have a profile with all of their videos.
 
 ***
 
 ## 8. Production README (8/7)
 
 ***
+## 9. Video Feed (BONUS)
+* Logged in users will have the ability to filter videos on the homepage and switch from 'For You' to 'Following' in order to only show videos of users they are following.
 
-## 9. Profiles (BONUS)
-* Each user will have a profile with all of their videos.
